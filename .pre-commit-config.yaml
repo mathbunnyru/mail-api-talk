@@ -21,7 +21,7 @@ repos:
 
   # Automatically sort python imports
   - repo: https://github.com/PyCQA/isort
-    rev: 5d9c96196def28a1819b6a755a669ec0a3add6aa # frozen: 10.0.0b2
+    rev: eb62da318ea543b82340f3d0a52bc0509c7e626e # frozen: 10.0.0b3
     hooks:
       - id: isort
         args: [--profile, black]
@@ -52,7 +52,7 @@ repos:
 
   # Autoformat: YAML, JSON, Markdown, etc.
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: 331f33fa4dfbcbca7c3da3620c137fde0faab273 # frozen: v3.9.10
+    rev: c035d5c3fc2ce295b961030061d09de67d9203dc # frozen: v3.10.1
     hooks:
       - id: prettier
 
